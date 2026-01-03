@@ -1,0 +1,8 @@
+# Ignore sensitive and local data
+
+.env
+/data/
+/gluetun/
+/qbittorrent/
+/nzbget/
+/prowlarr/
